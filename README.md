@@ -1,16 +1,29 @@
-# React + Vite
+🎨 Editor de diseño inspirado en Canva
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📖 Descripción
 
-Currently, two official plugins are available:
+Este proyecto es un prototipo inspirado en la experiencia de uso de Canva, desarrollado como un ejercicio para explorar el desarrollo de interfaces mediante prompting con inteligencia artificial.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El objetivo no fue replicar todas las funcionalidades de la plataforma, sino experimentar con herramientas de IA para acelerar el desarrollo, evaluar la calidad del código generado y comprender cómo integrar estas tecnologías en un flujo de trabajo de programación.
 
-## React Compiler
+✨ Características
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Interfaz inspirada en un editor de diseño.
+- Componentes generados y adaptados mediante prompting con IA.
+- Prototipo orientado a la experimentación y validación de ideas.
+- Enfoque en el desarrollo rápido de interfaces.
 
-## Expanding the ESLint configuration
+🛠️ Tecnologías utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- HTML5
+- CSS3
+- JavaScript
+- Herramientas de inteligencia artificial para asistencia en el desarrollo
+
+🎯 Objetivo
+
+Explorar el potencial de la inteligencia artificial como herramienta de apoyo en el desarrollo de software, utilizando prompting para construir un prototipo funcional y analizar sus posibilidades y limitaciones.
+
+📌 Estado del proyecto
+
+✅ Prototipo finalizado con fines de experimentación.
